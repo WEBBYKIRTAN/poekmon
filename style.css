@@ -1,0 +1,140 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body{
+    background: #f1f1f1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.card{
+    width: 95%;
+    max-width: 1450px;
+    height: 900px;
+    background: #ffd400;
+    border-radius: 30px;
+    position: relative;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+/* RIGHT SIDE */
+.big-split{
+    position: absolute;
+    right: 0;
+    top: 0;
+    width: 40%;
+    height: 100%;
+    background: #f7edcf;
+}
+
+/* CONTENT AREA */
+#content{
+    position: absolute;
+    left: 80px;
+    top: 60px;
+    width: 40%;
+    z-index: 2;
+}
+
+.logo{
+    width: 170px;
+    margin-bottom: 120px;
+}
+
+.subtitle{
+    letter-spacing: 10px;
+    font-size: 24px;
+    margin-bottom: 30px;
+    color: #111;
+}
+
+h1{
+    font-size: 140px;
+    font-weight: 900;
+    line-height: 1;
+    margin-bottom: 40px;
+    color: black;
+}
+
+.content{
+    font-size: 30px;
+    line-height: 1.7;
+    color: #222;
+    max-width: 700px;
+}
+
+.pagination{
+    margin-top: 70px;
+    font-size: 35px;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+/* PIKACHU IMAGE */
+.pikachu{
+    position:absolute;
+
+    width:500px;
+
+   left:65%;
+    top:42%;
+    transform: translate(-50%,-50%);
+
+    z-index:3;
+
+    background:transparent;
+}
+
+/* MENU ICON */
+.menu{
+    position: absolute;
+    top: 50px;
+    right: 70px;
+    z-index: 3;
+}
+
+.menu img{
+    width: 55px;
+    cursor: pointer;
+}
+
+/* SIDE DOTS */
+.sidedots{
+    position: absolute;
+    right: 40px;
+    top: 45%;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    z-index: 3;
+}
+
+.sidedots span{
+    width: 14px;
+    height: 14px;
+    background: #f3c400;
+    border-radius: 50%;
+}
+
+.sidedots span:first-child{
+    background: black;
+}
+
+/* WATERMARK */
+#watermark{
+    position: absolute;
+    bottom: -60px;
+    left: -40px;
+    opacity: 0.08;
+}
+
+#watermark img{
+    width: 350px;
+}

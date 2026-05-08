@@ -1,0 +1,41 @@
+.card{
+    position: relative;
+    width:250px;
+    height:350px;
+    padding:20px;
+    border-radius: 15px;
+    background: white;
+    box-shadow: 0 10px 20px rgba(0,0,0,1);
+}
+.id-number{
+    position: absolute;
+    top: 15px;
+    left:15px;
+    color: #aaa;
+    font-weight: bold;
+  
+}
+.heart-icon{
+    position: absolute;
+    top: 15px;
+    left: 15px;
+    cursor: pointer;
+    
+}
+.pokemon-img{
+    position: absolute;
+    top: 50%;
+    left:50%;
+    transform: translate(-50%,-50%);
+    width:150px;
+}
+.arrow{
+    bottom:20px;
+    right:20px;
+}
+
+.container{
+    display: flex;
+    height:100vh;
+    background-color: #f8faff;
+}
